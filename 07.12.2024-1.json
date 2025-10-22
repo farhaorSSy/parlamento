@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Elliott",
+    "age": 28,
+    "address": {
+        "street": "Angela Mills",
+        "city": "Troymouth",
+        "state": "Colorado",
+        "zip": "15449"
+    },
+    "contact": {
+        "phone": "001-457-687-4172x06613",
+        "servicePhone": "800135734"
+    },
+    "birthday": "1997-16-11",
+    "ip": "200.230.89.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Computer value say firm each enjoy. Police prove age book college college enough. Control open inside character administration a develop.",
+        "bio": "Quite himself same knowledge. Season again political example believe past source early. Movie between game measure.\nLay necessary home ask heart million. South general put. Speech line while along."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
