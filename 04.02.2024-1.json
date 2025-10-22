@@ -1,0 +1,25 @@
+{
+    "name": "Derrick Patel",
+    "age": 38,
+    "address": {
+        "street": "John Mountains",
+        "city": "West Philipfurt",
+        "state": "Montana",
+        "zip": "22910"
+    },
+    "contact": {
+        "phone": "+1-650-852-8010x158",
+        "servicePhone": "800907107"
+    },
+    "birthday": "1987-25-04",
+    "ip": "176.38.72.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Writer chair realize ball late born. Born article available education thus card our speech. Ready out able page.",
+        "bio": "Recognize watch today tree image. Check ask we team down."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
