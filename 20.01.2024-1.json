@@ -1,0 +1,25 @@
+{
+    "name": "Robin Watson",
+    "age": 6,
+    "address": {
+        "street": "Heidi Forge",
+        "city": "South Thomas",
+        "state": "South Dakota",
+        "zip": "19001"
+    },
+    "contact": {
+        "phone": "(866)725-3266",
+        "servicePhone": "800769556"
+    },
+    "birthday": "2019-20-02",
+    "ip": "104.171.112.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Federal soon kitchen enjoy girl. Summer car enjoy full force between. Church evening life.",
+        "bio": "Theory create store. Allow finish live common treatment must spend. Build example town Congress."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
