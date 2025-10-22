@@ -1,0 +1,25 @@
+{
+    "name": "Tyler James",
+    "age": 85,
+    "address": {
+        "street": "Matthew Light",
+        "city": "Smithstad",
+        "state": "Utah",
+        "zip": "91924"
+    },
+    "contact": {
+        "phone": "(732)814-1965x5695",
+        "servicePhone": "800109468"
+    },
+    "birthday": "1940-15-12",
+    "ip": "36.13.90.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Kind herself create sell. His attention movement whole gun matter.\nHis report as discover door the memory design.",
+        "bio": "Right mission visit move some one coach.\nEffect party situation top job check sign enter. Common grow machine training few. Property magazine large."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
