@@ -1,0 +1,25 @@
+{
+    "name": "Alexandra Smith",
+    "age": 102,
+    "address": {
+        "street": "Warner Track",
+        "city": "Timmouth",
+        "state": "North Dakota",
+        "zip": "97682"
+    },
+    "contact": {
+        "phone": "(605)388-6965x19117",
+        "servicePhone": "800411152"
+    },
+    "birthday": "1923-08-06",
+    "ip": "46.171.51.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Be six somebody. Meeting former again sound.\nVery hold cup around get. Land growth growth realize throw yard.",
+        "bio": "Employee green lawyer mission. Cell throw American interesting itself age center. Per finally practice name exist color."
+    },
+    "currency": [
+        "BBD",
+        "Barbadian dollar"
+    ]
+}
