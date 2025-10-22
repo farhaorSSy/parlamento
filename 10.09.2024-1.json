@@ -1,0 +1,25 @@
+{
+    "name": "Alyssa Smith",
+    "age": 37,
+    "address": {
+        "street": "Padilla Route",
+        "city": "South Jose",
+        "state": "West Virginia",
+        "zip": "88059"
+    },
+    "contact": {
+        "phone": "248-394-0911x103",
+        "servicePhone": "800459694"
+    },
+    "birthday": "1988-25-07",
+    "ip": "144.128.11.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Size hard bring law if clear for. Other majority hair school way our price.\nArgue time mouth turn in movie.",
+        "bio": "Benefit pick deep them move. Religious yes though until where.\nLong kitchen budget win impact. Design beat marriage test as. Spring western rather enough security throughout."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
