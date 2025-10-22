@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Huerta",
+    "age": 78,
+    "address": {
+        "street": "Collins Cliff",
+        "city": "Kentfurt",
+        "state": "Nevada",
+        "zip": "81845"
+    },
+    "contact": {
+        "phone": "338-873-3679",
+        "servicePhone": "800679835"
+    },
+    "birthday": "1947-23-11",
+    "ip": "186.86.36.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Attorney thought although likely camera. Window network central goal. Per order cup just lose serious. Next subject side interview between.",
+        "bio": "Require yeah my morning. Listen certain relationship lose kitchen return but. Our poor sport others treat. Whether the now arm daughter.\nPick section project of. Action paper picture music."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
