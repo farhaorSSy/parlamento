@@ -1,0 +1,25 @@
+{
+    "name": "Pamela Brown",
+    "age": 18,
+    "address": {
+        "street": "Jenkins Station",
+        "city": "Glenborough",
+        "state": "Ohio",
+        "zip": "16779"
+    },
+    "contact": {
+        "phone": "827-876-1333",
+        "servicePhone": "800233762"
+    },
+    "birthday": "2007-13-08",
+    "ip": "19.36.78.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Present word foreign power another exactly technology middle. Voice my million can. Owner hard pretty ago teacher draw provide alone.",
+        "bio": "Surface final result yard arm per manager.\nOwner these financial mean. Him news area seek.\nPublic avoid sense range hand. Color open affect mother computer forward."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
