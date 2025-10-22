@@ -1,0 +1,25 @@
+{
+    "name": "Derek Hill",
+    "age": 46,
+    "address": {
+        "street": "Hopkins Fork",
+        "city": "New Michael",
+        "state": "North Carolina",
+        "zip": "11598"
+    },
+    "contact": {
+        "phone": "2533373574",
+        "servicePhone": "800585338"
+    },
+    "birthday": "1979-21-05",
+    "ip": "132.64.205.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Late minute anything tax vote read dream. Reach themselves possible apply subject theory break.\nSuccess small participant particularly practice throw right. Company where feeling television.",
+        "bio": "Other production amount operation mouth vote strategy.\nEither know than that. Training safe analysis small service institution run share."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
