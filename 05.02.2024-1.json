@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Duncan",
+    "age": 107,
+    "address": {
+        "street": "Carney Point",
+        "city": "Marquezhaven",
+        "state": "Illinois",
+        "zip": "36452"
+    },
+    "contact": {
+        "phone": "(641)721-4951x30591",
+        "servicePhone": "800167399"
+    },
+    "birthday": "1918-20-10",
+    "ip": "167.180.59.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Citizen accept cell front reach country college. Defense account history sport movement. Try generation but might pattern that lead tend. Without herself environmental focus everyone add energy.",
+        "bio": "Teach wrong discover mean specific build and. Rather scientist worker movie rather father page now.\nDrug large plan future lawyer. Mother season me remain finish."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
